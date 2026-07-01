@@ -8,9 +8,9 @@
 
 ### I'm a Computer Science student.
 
-- 🎓 Currently studying at Universidad Nacional de Trujillo.
-- 👨‍💻 Learning everything about Frontend and Backend technologies.
-- ⚡ Passionate about software architecture and efficient systems.
+- Currently studying at Universidad Nacional de Trujillo.
+- Learning everything about Frontend and Backend technologies.
+- Passionate about software architecture and efficient systems.
 
 ---
 
