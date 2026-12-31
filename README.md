@@ -6,11 +6,11 @@
 
 <img align="right" alt="Coding GIF" height="160px" src="https://media.giphy.com/media/Ah3zHH7hvsSB2/giphy.gif" />
 
-### I'm a Computer Science student.
+### I'm a Junior Full Stack Developer.
 
-- Currently studying at Universidad Nacional de Trujillo.
+- Computer Science Engineering graduate from Universidad Nacional de Trujillo.
 - Learning everything about Frontend and Backend technologies.
-- Passionate about software architecture and efficient systems.
+- Interested in software architecture and cybersecurity.
 
 ---
 
