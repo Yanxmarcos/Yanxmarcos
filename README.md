@@ -1,7 +1,7 @@
 ### Hi there 👋 I'm [Yanxmarcos Chan](https://github.com/Yanxmarcos)
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Courier+Prime&color=271DF5&size=30&center=true&vCenter=true&width=600&lines=Hi!+I'm+Yanxmarcos+Chan;Computer+Science+Student;Aspiring+Software+Engineer;Building+Software+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Courier+Prime&color=271DF5&size=30&center=true&vCenter=true&width=600&lines=Hi!+I'm+Yanxmarcos+Chan;Junior+Full+Stack+Dev;Aspiring+Software+Engineer;Building+Software+Solutions" alt="Typing SVG" />
 </div>
 
 <img align="right" alt="Coding GIF" height="160px" src="https://media.giphy.com/media/Ah3zHH7hvsSB2/giphy.gif" />
